@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew formulae for [rehost](https://github.com/pietervanleuven/rehost) —
+Homebrew cask for [rehost](https://github.com/pietervanleuven/rehost) —
 an open-source CLI that migrates a website (files + database) from one
 shared host to another over SSH.
 
