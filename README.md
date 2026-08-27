@@ -8,4 +8,4 @@ shared host to another over SSH.
 brew install pietervanleuven/tap/rehost
 ```
 
-The formula is updated automatically by goreleaser on every rehost release.
+The cask is updated automatically by goreleaser on every rehost release.
